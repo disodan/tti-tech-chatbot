@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TTI Tech - Official Chatbot</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); min-height: 100vh; padding: 20px; }
+        .container { max-width: 800px; margin: 0 auto; background: white; border-radius: 15px; box-shadow: 0 20px 40px rgba(0,0,0,0.1); overflow: hidden; }
+        .header { background: #2c3e50; color: white; padding: 30px; text-align: center; }
+        .header h1 { font-size: 2.5em; margin-bottom: 10px; }
+        .info-section { padding: 30px; background: #f8f9fa; }
+        .courses { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin: 20px 0; }
+        .course-card { background: white; padding: 20px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); border-left: 4px solid #3498db; }
+        .course-card h3 { color: #2c3e50; margin-bottom: 10px; }
+        .course-card .price { font-size: 1.3em; font-weight: bold; color: #27ae60; margin: 10px 0; }
+        .chat-container { padding: 20px; }
+        .test-instructions { background: #e8f4fd; padding: 20px; border-radius: 10px; margin: 20px 0; }
+        .contact-info { background: #2c3e50; color: white; padding: 20px; text-align: center; margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>TTI Tech Institute</h1>
+            <p>Technology Training & Certification Center</p>
+        </div>
+        
+        <div class="info-section">
+            <h2>Welcome to TTI Tech!</h2>
+            <p>We offer comprehensive technology certification programs to launch your career in tech repair and maintenance.</p>
+            
+            <div class="courses">
+                <div class="course-card">
+                    <h3>🖥️ Computer Maintenance</h3>
+                    <p>Become a skilled PC technician</p>
+                    <div class="price">8,000 ETB</div>
+                    <small>3-month certification</small>
+                </div>
+                
+                <div class="course-card">
+                    <h3>📱 Mobile Maintenance</h3>
+                    <p>Expert smartphone repair technician</p>
+                    <div class="price">8,000 ETB</div>
+                    <small>3-month certification</small>
+                </div>
+                
+                <div class="course-card">
+                    <h3>🔌 Electronics Maintenance</h3>
+                    <p>Master electronics repair fundamentals</p>
+                    <div class="price">8,000 ETB</div>
+                    <small>3-month certification</small>
+                </div>
+            </div>
+        </div>
+        
+        <div class="test-instructions">
+            <h3>Test Our AI Assistant:</h3>
+            <ul>
+                <li>"Hello" - Start a conversation</li>
+                <li>"Computer course price" - Check pricing</li>
+                <li>"Mobile maintenance details" - Course information</li>
+                <li>"Where are you located?" - Find our address</li>
+                <li>Try in Amharic or Afan Oromo!</li>
+            </ul>
+        </div>
+        
+        <div class="chat-container">
+            <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+            <df-messenger
+                intent="WELCOME"
+                chat-title="TTI Tech Assistant"
+                agent-id="d0e711bc-f905-4b16-94a0-855e9fe28a33"
+                language-code="en"
+                chat-icon="https://img.icons8.com/color/96/000000/chat.png"
+                expand="true">
+            </df-messenger>
+        </div>
+        
+        <div class="contact-info">
+            <h3>Contact Us</h3>
+            <p>📍 Mexico K.Kare, Building, Office No. 124, Addis Ababa</p>
+            <p>📞 +251 911 232 426</p>
+        </div>
+    </div>
+</body>
+</html>
